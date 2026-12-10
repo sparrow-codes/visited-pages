@@ -75,17 +75,32 @@
         that you voluntarily provide while using the App.
     </p>
 
+    <p>
+        For each item we state whether it is required or optional. Without the
+        required data, an account cannot be created or a place cannot be saved.
+        If you do not provide optional data, that information simply does not
+        appear in the App.
+    </p>
+
     <h3>Account Data</h3>
 
     <p>
-        When you create and use a Visited account, we may process:
+        When you create and use a Visited account, we process:
     </p>
 
     <ul>
-        <li>your email address;</li>
-        <li>authentication and account identifiers;</li>
-        <li>profile information you choose to provide;</li>
-        <li>profile image or avatar, if provided.</li>
+        <li>
+            your email address (required) – used to sign in, confirm your
+            account and reset your password; an account cannot be created
+            without it;
+        </li>
+        <li>a password (required) – an account cannot be created without it;</li>
+        <li>authentication and account identifiers, assigned automatically;</li>
+        <li>a display name (optional);</li>
+        <li>
+            a profile picture (optional) – if you do not add one, a default icon
+            is shown.
+        </li>
     </ul>
 
     <p>
@@ -97,39 +112,101 @@
 
     <p>
         When using the App, you may create and store information about places
-        you have visited, including:
+        you have visited:
     </p>
 
     <ul>
-        <li>place names and titles;</li>
-        <li>descriptions;</li>
-        <li>ratings;</li>
-        <li>dates of visits;</li>
-        <li>tags or categories;</li>
-        <li>photographs;</li>
-        <li>location names;</li>
-        <li>geographic coordinates associated with a place.</li>
+        <li>
+            the place name (required for each place) – a place cannot be saved
+            without it;
+        </li>
+        <li>
+            a description, rating, visit date, tags and location name
+            (optional);
+        </li>
+        <li>
+            the place's geographic coordinates (optional) – a place without
+            coordinates is not shown on the map; see “Location Data” for
+            details;
+        </li>
+        <li>up to 3 photos per place (optional);</li>
+        <li>whether you have archived the place;</li>
+        <li>when the entry was created and last changed, recorded automatically.</li>
     </ul>
 
     <p>
-        This information is provided voluntarily by you as part of the core
-        functionality of Visited.
+        Places and photos are visible only to you. Visited does not let you
+        share places with other users or create groups.
+    </p>
+
+    <p>
+        Before upload, photos are re-compressed on your device and their
+        metadata (EXIF), including GPS location and camera information, is
+        removed. Photos are kept in private storage and shown only to you
+        through links that are valid for a short time.
+    </p>
+
+    <p>
+        Access to the camera and photo library is optional. The App will request
+        the appropriate operating-system permission. Without it, you cannot add
+        photos from that source.
     </p>
 
     <h3>Location Data</h3>
 
     <p>
         Visited allows you to associate geographic locations with places stored
-        in the App.
+        in the App. A place's location may include:
     </p>
-
-    <p>Depending on the functionality you use, location information may include:</p>
 
     <ul>
         <li>latitude and longitude;</li>
-        <li>a location selected manually on a map;</li>
+        <li>
+            location accuracy (in metres), if the location was determined from
+            your device's location;
+        </li>
         <li>a location name.</li>
     </ul>
+
+    <p>
+        You can set a place's location by choosing a point on the map, by
+        searching for a place, or by using your device's current location.
+    </p>
+
+    <p>
+        The App reads your device's location only in connection with an action
+        you take, never in the background:
+    </p>
+
+    <ul>
+        <li>
+            when you choose “Use my current location” – the location is saved as
+            the place's location;
+        </li>
+        <li>
+            when you choose “My location” on the map – the map is centred on your
+            position, but nothing is saved;
+        </li>
+        <li>
+            when you quick add a place with a photo (“Quick add a place with a
+            photo”) – after you take or choose a photo, the App automatically
+            adds your current location, a place name derived from it, and
+            today's date as the visit date to the new place.
+        </li>
+    </ul>
+
+    <p>
+        You can later change a place's name, date and location, and delete the
+        whole place.
+    </p>
+
+    <p>
+        To find a place name from coordinates and to enable search, the
+        coordinates and the text you type are sent to a geocoding service
+        provider (Geoapify). Displaying the map requires downloading map tiles
+        from a map provider (OpenFreeMap), which thereby learns which area is
+        being displayed. See section 5 for details.
+    </p>
 
     <p>
         Visited does not use location information for advertising or user
@@ -137,33 +214,57 @@
     </p>
 
     <p>
-        Where access to your device's location is required, the App will request
-        the appropriate operating-system permission.
+        Access to your device's location is optional. The App will request the
+        appropriate operating-system permission the first time you use one of
+        the features above. If you refuse or revoke this permission in your
+        device settings, you can still set a location on the map or by search,
+        and a quick-added place is saved without a location.
     </p>
 
+    <h3>Data Stored on Your Device</h3>
+
     <p>
-        You may refuse or revoke location permission through your device
-        settings. Some location-related functionality may then be unavailable.
+        The App stores only the following on your device:
+    </p>
+
+    <ul>
+        <li>the App language you selected;</li>
+        <li>
+            login session data, so that you do not have to sign in every time
+            you open the App.
+        </li>
+    </ul>
+
+    <p>
+        This data is necessary for the App to work and is not used for
+        tracking.
     </p>
 
     <h3>Technical and Security Data</h3>
 
     <p>
-        Our infrastructure providers may automatically process limited technical
-        information necessary to operate and secure the service, such as:
+        When you use Visited, our providers – Supabase, Geoapify, OpenFreeMap
+        and GitHub, which hosts this website and the legal documents –
+        automatically receive technical information necessary to operate and
+        secure the service:
     </p>
 
     <ul>
         <li>IP address;</li>
-        <li>device or network information;</li>
-        <li>authentication events;</li>
-        <li>server logs;</li>
-        <li>timestamps;</li>
-        <li>information required to detect errors, abuse or unauthorized access.</li>
+        <li>
+            standard request data, such as the time of the request, the address
+            of the requested resource, and information about the app or browser;
+        </li>
+        <li>
+            for Supabase, also authentication events (e.g. sign-up, sign-in,
+            password reset) and server logs, including logs of account deletion.
+        </li>
     </ul>
 
     <p>
         We do not use this information for advertising or marketing profiling.
+        See section 5 for more about our providers and section 7 for how long
+        logs are kept.
     </p>
 
     <h2>3. How We Use Personal Data</h2>

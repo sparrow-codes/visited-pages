@@ -80,17 +80,31 @@
         dane, które dobrowolnie przekazujesz podczas korzystania z Aplikacji.
     </p>
 
+    <p>
+        Przy poszczególnych danych zaznaczamy, czy ich podanie jest wymagane,
+        czy opcjonalne. Bez danych wymaganych nie można założyć konta ani
+        zapisać miejsca. Jeśli nie podasz danych opcjonalnych, dana informacja
+        po prostu nie pojawi się w Aplikacji.
+    </p>
+
     <h3>Dane konta</h3>
 
     <p>
-        Podczas tworzenia i korzystania z konta Visited możemy przetwarzać:
+        Podczas tworzenia i korzystania z konta Visited przetwarzamy:
     </p>
 
     <ul>
-        <li>adres e-mail;</li>
-        <li>identyfikatory uwierzytelniania i konta;</li>
-        <li>informacje profilowe, które zdecydujesz się podać;</li>
-        <li>zdjęcie profilowe lub awatar, jeśli je dodasz.</li>
+        <li>
+            adres e-mail (wymagane) – służy do logowania, potwierdzenia konta
+            i resetowania hasła; bez niego nie można założyć konta;
+        </li>
+        <li>hasło (wymagane) – bez niego nie można założyć konta;</li>
+        <li>identyfikatory uwierzytelniania i konta, nadawane automatycznie;</li>
+        <li>nazwę wyświetlaną (opcjonalnie);</li>
+        <li>
+            zdjęcie profilowe (opcjonalnie) – jeśli go nie dodasz, wyświetlana
+            jest domyślna ikona.
+        </li>
     </ul>
 
     <p>
@@ -103,42 +117,102 @@
 
     <p>
         Podczas korzystania z Aplikacji możesz tworzyć i przechowywać informacje
-        dotyczące odwiedzonych miejsc, w tym:
+        dotyczące odwiedzonych miejsc:
     </p>
 
     <ul>
-        <li>nazwy i tytuły miejsc;</li>
-        <li>opisy;</li>
-        <li>oceny;</li>
-        <li>daty odwiedzin;</li>
-        <li>tagi lub kategorie;</li>
-        <li>zdjęcia;</li>
-        <li>nazwy lokalizacji;</li>
-        <li>współrzędne geograficzne związane z miejscem.</li>
+        <li>
+            nazwę miejsca (wymagane dla każdego miejsca) – bez niej miejsca nie
+            można zapisać;
+        </li>
+        <li>
+            opis, ocenę, datę odwiedzin, tagi i nazwę lokalizacji (opcjonalnie);
+        </li>
+        <li>
+            współrzędne geograficzne miejsca (opcjonalnie) – miejsce bez
+            współrzędnych nie jest pokazywane na mapie; szczegóły znajdziesz
+            w części „Dane lokalizacyjne”;
+        </li>
+        <li>do 3 zdjęć dla każdego miejsca (opcjonalnie);</li>
+        <li>informację, czy miejsce zostało przez Ciebie zarchiwizowane;</li>
+        <li>daty utworzenia i ostatniej zmiany wpisu, zapisywane automatycznie.</li>
     </ul>
 
     <p>
-        Informacje te są przekazywane przez Ciebie dobrowolnie w ramach
-        podstawowej funkcjonalności Visited.
+        Miejsca i zdjęcia są widoczne wyłącznie dla Ciebie. Visited nie
+        umożliwia udostępniania miejsc innym użytkownikom ani tworzenia grup.
+    </p>
+
+    <p>
+        Przed wysłaniem zdjęcia są ponownie kompresowane na Twoim urządzeniu,
+        a ich metadane (EXIF), w tym lokalizacja GPS i informacje o aparacie,
+        są usuwane. Zdjęcia są przechowywane w prywatnym magazynie i wyświetlane
+        wyłącznie Tobie za pomocą linków ważnych przez krótki czas.
+    </p>
+
+    <p>
+        Dostęp do aparatu i biblioteki zdjęć jest opcjonalny. Aplikacja poprosi
+        o odpowiednie uprawnienie za pośrednictwem systemu operacyjnego. Bez
+        niego nie dodasz zdjęć z danego źródła.
     </p>
 
     <h3>Dane lokalizacyjne</h3>
 
     <p>
         Visited umożliwia przypisanie lokalizacji geograficznej do miejsc
-        zapisanych w Aplikacji.
-    </p>
-
-    <p>
-        W zależności od wykorzystywanych funkcji dane lokalizacyjne mogą
-        obejmować:
+        zapisanych w Aplikacji. Lokalizacja miejsca może obejmować:
     </p>
 
     <ul>
         <li>szerokość i długość geograficzną;</li>
-        <li>lokalizację wybraną ręcznie na mapie;</li>
+        <li>
+            dokładność lokalizacji (w metrach), jeżeli lokalizacja została
+            ustalona na podstawie lokalizacji urządzenia;
+        </li>
         <li>nazwę lokalizacji.</li>
     </ul>
+
+    <p>
+        Lokalizację miejsca możesz ustawić, wskazując punkt na mapie,
+        wyszukując miejsce lub korzystając z bieżącej lokalizacji urządzenia.
+    </p>
+
+    <p>
+        Aplikacja odczytuje lokalizację urządzenia wyłącznie w związku z Twoim
+        działaniem, nigdy w tle:
+    </p>
+
+    <ul>
+        <li>
+            po wybraniu opcji „Użyj mojej bieżącej lokalizacji” – lokalizacja
+            jest zapisywana jako lokalizacja miejsca;
+        </li>
+        <li>
+            po wybraniu opcji „Moja lokalizacja” na mapie – mapa zostaje
+            wyśrodkowana na Twojej pozycji, ale nic nie jest zapisywane;
+        </li>
+        <li>
+            przy szybkim dodawaniu miejsca ze zdjęciem („Szybko dodaj miejsce
+            ze zdjęciem”) – po zrobieniu lub wybraniu zdjęcia Aplikacja
+            automatycznie dodaje do nowego miejsca Twoją bieżącą lokalizację,
+            ustaloną na jej podstawie nazwę miejsca oraz dzisiejszą datę jako
+            datę odwiedzin.
+        </li>
+    </ul>
+
+    <p>
+        Nazwę, datę i lokalizację miejsca możesz później zmienić, a całe
+        miejsce usunąć.
+    </p>
+
+    <p>
+        Aby ustalić nazwę miejsca na podstawie współrzędnych i umożliwić
+        wyszukiwanie, współrzędne oraz wpisywany tekst są przesyłane do
+        dostawcy usługi geokodowania (Geoapify). Wyświetlenie mapy wymaga
+        pobrania jej fragmentów od dostawcy map (OpenFreeMap), który w ten
+        sposób otrzymuje informację o wyświetlanym obszarze. Szczegóły
+        znajdziesz w sekcji 5.
+    </p>
 
     <p>
         Visited nie wykorzystuje danych lokalizacyjnych do celów reklamowych ani
@@ -146,39 +220,59 @@
     </p>
 
     <p>
-        Jeżeli dana funkcja wymaga dostępu do lokalizacji urządzenia, Aplikacja
-        poprosi o odpowiednie uprawnienie za pośrednictwem systemu operacyjnego.
+        Dostęp do lokalizacji urządzenia jest opcjonalny. Aplikacja poprosi
+        o odpowiednie uprawnienie za pośrednictwem systemu operacyjnego, gdy po
+        raz pierwszy skorzystasz z jednej z powyższych funkcji. Jeśli odmówisz
+        lub cofniesz to uprawnienie w ustawieniach urządzenia, nadal możesz
+        ustawić lokalizację na mapie lub przez wyszukiwanie, a szybko dodane
+        miejsce zostanie zapisane bez lokalizacji.
     </p>
 
+    <h3>Dane przechowywane na urządzeniu</h3>
+
     <p>
-        Możesz odmówić udzielenia dostępu do lokalizacji lub cofnąć takie
-        uprawnienie w ustawieniach urządzenia. W takim przypadku niektóre funkcje
-        związane z lokalizacją mogą być niedostępne.
+        Aplikacja przechowuje na Twoim urządzeniu wyłącznie:
+    </p>
+
+    <ul>
+        <li>wybrany język Aplikacji;</li>
+        <li>
+            dane sesji logowania, dzięki którym nie musisz logować się przy
+            każdym uruchomieniu Aplikacji.
+        </li>
+    </ul>
+
+    <p>
+        Dane te są niezbędne do działania Aplikacji i nie są wykorzystywane do
+        śledzenia.
     </p>
 
     <h3>Dane techniczne i dotyczące bezpieczeństwa</h3>
 
     <p>
-        Dostawcy naszej infrastruktury mogą automatycznie przetwarzać ograniczony
-        zakres informacji technicznych niezbędnych do działania i zabezpieczenia
-        usługi, takich jak:
+        Podczas korzystania z Visited nasi dostawcy – Supabase, Geoapify,
+        OpenFreeMap oraz GitHub, który hostuje tę stronę i dokumenty prawne –
+        automatycznie otrzymują informacje techniczne niezbędne do działania
+        i zabezpieczenia usługi:
     </p>
 
     <ul>
         <li>adres IP;</li>
-        <li>informacje o urządzeniu lub sieci;</li>
-        <li>zdarzenia związane z uwierzytelnianiem;</li>
-        <li>logi serwera;</li>
-        <li>znaczniki czasu;</li>
         <li>
-            informacje niezbędne do wykrywania błędów, nadużyć lub
-            nieautoryzowanego dostępu.
+            standardowe dane żądania, takie jak jego czas, adres żądanego zasobu
+            oraz informacje o aplikacji lub przeglądarce;
+        </li>
+        <li>
+            w przypadku Supabase także zdarzenia związane z uwierzytelnianiem
+            (np. rejestracja, logowanie, reset hasła) oraz logi serwera, w tym
+            logi operacji usunięcia konta.
         </li>
     </ul>
 
     <p>
         Nie wykorzystujemy tych informacji do celów reklamowych ani profilowania
-        marketingowego.
+        marketingowego. Więcej o dostawcach znajdziesz w sekcji 5, a o okresach
+        przechowywania logów – w sekcji 7.
     </p>
 
     <h2>3. W jaki sposób wykorzystujemy dane osobowe</h2>
