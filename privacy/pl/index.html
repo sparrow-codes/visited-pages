@@ -382,52 +382,153 @@
 
     <h2>5. Dostawcy usług</h2>
 
+    <p>
+        Poniżej opisujemy dostawców, którzy otrzymują dane osobowe w związku
+        z działaniem Visited: jaką usługę świadczą, jakie dane otrzymują, kiedy,
+        w jakiej roli i gdzie są przetwarzane. Informacje o przekazywaniu danych
+        poza Europejski Obszar Gospodarczy znajdziesz w sekcji 6.
+    </p>
+
     <h3>Supabase</h3>
 
     <p>
-        Visited korzysta z <strong>Supabase</strong> w celu zapewnienia usług
-        backendowych, w tym:
+        Visited korzysta z <strong>Supabase</strong> (Supabase Pte. Ltd.,
+        Singapur) w celu zapewnienia usług backendowych, w tym:
     </p>
 
     <ul>
         <li>uwierzytelniania użytkowników;</li>
         <li>usług bazodanowych;</li>
         <li>przechowywania treści użytkowników i zdjęć;</li>
+        <li>
+            wysyłania wiadomości e-mail związanych z kontem, takich jak
+            potwierdzenie rejestracji, reset hasła i potwierdzenie zmiany adresu
+            e-mail;
+        </li>
         <li>powiązanej infrastruktury backendowej.</li>
     </ul>
 
     <p>
-        Podstawowa infrastruktura Supabase wykorzystywana przez Visited jest
-        hostowana na terenie
+        Supabase otrzymuje dane konta, treści dodawane do Visited oraz dane
+        techniczne opisane w sekcji 2 – za każdym razem, gdy korzystasz
+        z Aplikacji.
+    </p>
+
+    <p>
+        Baza danych Visited i przechowywane pliki znajdują się na terenie
         <strong>
             Unii Europejskiej, w regionie AWS Europe (Ireland)
             (<code>eu-west-1</code>)
         </strong>.
+        Dane potrzebne do obsługi i zabezpieczenia usługi, takie jak logi
+        systemowe, mogą być przetwarzane również w innych lokalizacjach
+        (szczegóły w sekcji 6).
     </p>
 
     <p>
-        Supabase przetwarza dane osobowe w naszym imieniu jako dostawca usług /
-        podmiot przetwarzający, zgodnie z odpowiednimi zobowiązaniami umownymi
-        oraz przepisami dotyczącymi ochrony danych.
+        Supabase przetwarza dane osobowe w naszym imieniu jako podmiot
+        przetwarzający, na podstawie umowy powierzenia przetwarzania danych,
+        która stanowi część warunków korzystania z usług Supabase.
+    </p>
+
+    <h3>Geoapify</h3>
+
+    <p>
+        Visited korzysta z usług <strong>Geoapify</strong> (KEPTAGO LTD, Cypr)
+        w celu ustalania nazwy miejsca na podstawie współrzędnych
+        (geokodowanie odwrotne) oraz wyszukiwania miejsc.
+    </p>
+
+    <p>
+        Geoapify otrzymuje:
+    </p>
+
+    <ul>
+        <li>
+            dokładne współrzędne i język Aplikacji – za każdym razem, gdy
+            ustawiasz lokalizację miejsca (na podstawie lokalizacji urządzenia,
+            przez wskazanie punktu na mapie lub automatycznie przy szybkim
+            dodawaniu miejsca ze zdjęciem);
+        </li>
+        <li>wpisywany tekst – gdy wyszukujesz miejsce;</li>
+        <li>adres IP i standardowe dane żądania.</li>
+    </ul>
+
+    <p>
+        Aplikacja nie przekazuje Geoapify identyfikatora Twojego konta ani
+        adresu e-mail.
+    </p>
+
+    <p>
+        Geoapify przetwarza te dane w naszym imieniu jako podmiot
+        przetwarzający, na serwerach w Unii Europejskiej. Według informacji
+        Geoapify dane zapytań są zwykle przechowywane nie dłużej niż 24
+        godziny, a w razie podejrzenia nadużyć – do 2 miesięcy.
+    </p>
+
+    <h3>OpenFreeMap</h3>
+
+    <p>
+        Visited wyświetla mapy z wykorzystaniem stylów i fragmentów map
+        (kafelków) udostępnianych przez <strong>OpenFreeMap</strong>
+        (Hyperknot Software Kft., Węgry).
+    </p>
+
+    <p>
+        Za każdym razem, gdy w Aplikacji wyświetlana jest mapa, OpenFreeMap
+        otrzymuje Twój adres IP, standardowe dane żądania oraz informację, jaki
+        obszar mapy i w jakim przybliżeniu jest wyświetlany. Gdy mapa jest
+        wyśrodkowana na Twojej lokalizacji, wyświetlany obszar wskazuje
+        w przybliżeniu, gdzie się znajdujesz.
+    </p>
+
+    <p>
+        OpenFreeMap przetwarza te dane jako niezależny administrator, na
+        podstawie własnej
+        <a href="https://openfreemap.org/privacy/">polityki prywatności</a>.
+        Według niej serwery znajdują się w Niemczech i Finlandii, zwykłe logi
+        dostępu nie zawierają adresów IP, a logi są usuwane po 7 dniach (logi
+        dotyczące incydentów bezpieczeństwa – najpóźniej po 30 dniach).
+        OpenFreeMap korzysta z sieci dostarczania treści Cloudflare (szczegóły
+        w sekcji 6).
     </p>
 
     <h3>MapLibre</h3>
 
     <p>
-        Visited wykorzystuje technologię <strong>MapLibre</strong> do
-        wyświetlania interaktywnych map.
+        Do wyświetlania map Visited wykorzystuje <strong>MapLibre</strong> –
+        bibliotekę typu open source wbudowaną w Aplikację. MapLibre nie jest
+        usługą zewnętrzną i sama nie przesyła danych do żadnego podmiotu;
+        pobiera jedynie mapy od OpenFreeMap, jak opisano powyżej.
+    </p>
+
+    <h3>GitHub Pages (strona internetowa)</h3>
+
+    <p>
+        Strona internetowa Visited, w tym ta Polityka prywatności i pozostałe
+        dokumenty prawne, jest hostowana w usłudze <strong>GitHub Pages</strong>
+        (GitHub B.V., Holandia / GitHub, Inc., USA) – również wtedy, gdy
+        otwierasz te dokumenty z poziomu Aplikacji.
     </p>
 
     <p>
-        MapLibre jest biblioteką mapową typu open source. Sama biblioteka nie
-        stanowi usługi reklamowej ani analitycznej.
+        GitHub otrzymuje Twój adres IP i standardowe dane żądania i zapisuje
+        adres IP w celach bezpieczeństwa. GitHub przetwarza te dane jako
+        niezależny administrator, na podstawie własnego
+        <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">oświadczenia o ochronie prywatności</a>.
+        Sama strona nie używa plików cookie, narzędzi analitycznych ani zasobów
+        zewnętrznych.
     </p>
 
+    <h3>Proton (poczta e-mail)</h3>
+
     <p>
-        Dane mapowe mogą pochodzić od zewnętrznych dostawców map lub usług
-        geokodowania. Jeżeli tacy dostawcy będą przetwarzać dane osobowe w ramach
-        świadczenia swoich usług, niniejsza Polityka prywatności zostanie
-        odpowiednio zaktualizowana, jeżeli będzie to wymagane.
+        Skrzynka pocztowa, za pośrednictwem której się z nami kontaktujesz
+        (w tym w sprawie usunięcia konta), jest prowadzona w usłudze
+        <strong>Proton Mail</strong> (Proton AG, Szwajcaria). Proton
+        przechowuje wiadomości, które do nas wysyłasz, oraz nasze odpowiedzi.
+        Szwajcaria jest państwem, wobec którego Komisja Europejska stwierdziła
+        odpowiedni stopień ochrony danych (szczegóły w sekcji 6).
     </p>
 
     <h2>6. Międzynarodowe przekazywanie danych</h2>
