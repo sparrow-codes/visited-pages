@@ -534,28 +534,82 @@
     <h2>6. Międzynarodowe przekazywanie danych</h2>
 
     <p>
-        Podstawowa infrastruktura backendowa wykorzystywana przez Visited jest
-        hostowana na terenie Unii Europejskiej.
+        Poniżej wyjaśniamy, które dane pozostają w Europejskim Obszarze
+        Gospodarczym („EOG”), a które mogą być przekazywane poza niego, do
+        jakich państw i na jakiej podstawie. Nazwy dostawców odpowiadają
+        sekcji 5.
     </p>
 
-    <p>
-        Niektórzy dostawcy usług lub ich podwykonawcy mogą jednak przetwarzać
-        ograniczony zakres danych osobowych poza Europejskim Obszarem
-        Gospodarczym („EOG”), na przykład podczas świadczenia usług technicznych,
-        bezpieczeństwa lub wsparcia.
-    </p>
+    <h3>Dane przetwarzane w EOG</h3>
+
+    <ul>
+        <li>
+            <strong>Supabase</strong> – baza danych Visited i przechowywane pliki
+            (konto, miejsca, zdjęcia) znajdują się w Irlandii (region AWS
+            <code>eu-west-1</code>).
+        </li>
+        <li>
+            <strong>Geoapify</strong> – zapytania o nazwy miejsc i wyszukiwanie
+            są obsługiwane na serwerach w Unii Europejskiej.
+        </li>
+        <li>
+            <strong>OpenFreeMap</strong> – serwery map znajdują się w Niemczech
+            i Finlandii (zob. też informację o Cloudflare poniżej).
+        </li>
+    </ul>
+
+    <h3>Przekazywanie danych poza EOG</h3>
+
+    <ul>
+        <li>
+            <strong>Supabase (Singapur, USA)</strong> – Supabase Pte. Ltd. ma
+            siedzibę w Singapurze, a część danych potrzebnych do obsługi,
+            zabezpieczenia i wsparcia usługi – takich jak logi systemowe, adres
+            IP, zdarzenia związane z uwierzytelnianiem i dane potrzebne do
+            wysyłki wiadomości e-mail dotyczących konta – może być przetwarzana
+            w Singapurze i w Stanach Zjednoczonych, także przez podwykonawców
+            Supabase. Podstawa: standardowe klauzule umowne zatwierdzone przez
+            Komisję Europejską (decyzja wykonawcza Komisji (UE) 2021/914),
+            stanowiące część
+            <a href="https://supabase.com/legal/dpa">umowy powierzenia przetwarzania danych z Supabase</a>.
+        </li>
+        <li>
+            <strong>GitHub Pages (USA)</strong> – adres IP i dane żądania przy
+            otwieraniu strony internetowej i dokumentów prawnych Visited. GitHub
+            przetwarza te dane jako niezależny administrator. Podstawa wskazana
+            przez GitHub: decyzja Komisji Europejskiej stwierdzająca odpowiedni
+            stopień ochrony w ramach EU-US Data Privacy Framework, w którym
+            GitHub, Inc. uczestniczy, oraz standardowe klauzule umowne
+            (zob.
+            <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">oświadczenie GitHub o ochronie prywatności</a>).
+        </li>
+        <li>
+            <strong>Proton (Szwajcaria)</strong> – wiadomości e-mail, które do
+            nas wysyłasz, i nasze odpowiedzi. Podstawa: decyzja Komisji
+            Europejskiej stwierdzająca odpowiedni stopień ochrony danych
+            w Szwajcarii.
+        </li>
+    </ul>
+
+    <h3>Cloudflare</h3>
 
     <p>
-        Jeżeli dane osobowe objęte RODO są przekazywane poza EOG, stosowane są
-        odpowiednie zabezpieczenia wymagane przez obowiązujące przepisy dotyczące
-        ochrony danych.
+        OpenFreeMap korzysta z sieci dostarczania treści
+        <strong>Cloudflare</strong> (Cloudflare, Inc., USA). Żądania map są
+        zwykle obsługiwane przez serwer Cloudflare położony najbliżej Ciebie
+        (dla użytkowników w Polsce – zazwyczaj w UE), jednak Cloudflare jest
+        firmą amerykańską i nie można wykluczyć przetwarzania adresu IP i danych
+        żądania w USA. OpenFreeMap korzysta z Cloudflare jako niezależny
+        administrator – więcej informacji znajdziesz w
+        <a href="https://openfreemap.org/privacy/">polityce prywatności OpenFreeMap</a>.
     </p>
 
+    <h3>Kopia zabezpieczeń</h3>
+
     <p>
-        W zależności od państwa docelowego i dostawcy zabezpieczenia te mogą
-        obejmować decyzję Komisji Europejskiej stwierdzającą odpowiedni stopień
-        ochrony lub standardowe klauzule umowne zatwierdzone przez Komisję
-        Europejską.
+        Możesz poprosić o więcej informacji na temat przekazywania danych lub
+        o kopię zastosowanych zabezpieczeń, pisząc na adres
+        <a href="mailto:sparrow-codes@protonmail.com">sparrow-codes@protonmail.com</a>.
     </p>
 
     <h2>7. Okres przechowywania danych</h2>

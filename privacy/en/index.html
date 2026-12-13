@@ -507,26 +507,77 @@
     <h2>6. International Data Transfers</h2>
 
     <p>
-        The primary backend infrastructure used by Visited is hosted within the
-        European Union.
+        Below we explain which data stays in the European Economic Area
+        (“EEA”), which data may be transferred outside it, to which countries
+        and on what basis. Provider names match section 5.
     </p>
 
-    <p>
-        However, some service providers or their subprocessors may process
-        limited personal data outside the European Economic Area ("EEA"), for
-        example when providing technical, security or support services.
-    </p>
+    <h3>Data Processed in the EEA</h3>
+
+    <ul>
+        <li>
+            <strong>Supabase</strong> – the Visited database and stored files
+            (account, places, photos) are located in Ireland (AWS region
+            <code>eu-west-1</code>).
+        </li>
+        <li>
+            <strong>Geoapify</strong> – place-name lookups and searches are
+            handled on servers in the European Union.
+        </li>
+        <li>
+            <strong>OpenFreeMap</strong> – the map servers are located in
+            Germany and Finland (see also the note on Cloudflare below).
+        </li>
+    </ul>
+
+    <h3>Transfers Outside the EEA</h3>
+
+    <ul>
+        <li>
+            <strong>Supabase (Singapore, USA)</strong> – Supabase Pte. Ltd. is
+            based in Singapore, and some of the data needed to operate, secure
+            and support the service – such as system logs, IP addresses,
+            authentication events and the data needed to send account-related
+            emails – may be processed in Singapore and the United States,
+            including by Supabase's subprocessors. Basis: standard contractual
+            clauses approved by the European Commission (Commission Implementing
+            Decision (EU) 2021/914), which form part of the
+            <a href="https://supabase.com/legal/dpa">Supabase data processing agreement</a>.
+        </li>
+        <li>
+            <strong>GitHub Pages (USA)</strong> – IP address and request data
+            when you open the Visited website and legal documents. GitHub
+            processes this data as an independent controller. Basis stated by
+            GitHub: the European Commission's adequacy decision under the EU-US
+            Data Privacy Framework, in which GitHub, Inc. participates, and
+            standard contractual clauses (see the
+            <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>).
+        </li>
+        <li>
+            <strong>Proton (Switzerland)</strong> – the emails you send us and
+            our replies. Basis: the European Commission's decision that
+            Switzerland provides an adequate level of data protection.
+        </li>
+    </ul>
+
+    <h3>Cloudflare</h3>
 
     <p>
-        Where personal data protected by the GDPR is transferred outside the EEA,
-        appropriate safeguards will be used as required by applicable
-        data-protection law.
+        OpenFreeMap uses the <strong>Cloudflare</strong> content delivery
+        network (Cloudflare, Inc., USA). Map requests are usually handled by the
+        Cloudflare server closest to you (for users in Poland, usually in the
+        EU), but Cloudflare is a US company and processing of your IP address
+        and request data in the US cannot be ruled out. OpenFreeMap uses
+        Cloudflare as an independent controller – for more information, see the
+        <a href="https://openfreemap.org/privacy/">OpenFreeMap privacy policy</a>.
     </p>
 
+    <h3>Copy of the Safeguards</h3>
+
     <p>
-        Depending on the destination and provider, these safeguards may include
-        an adequacy decision adopted by the European Commission or Standard
-        Contractual Clauses approved by the European Commission.
+        You can ask for more information about data transfers or for a copy of
+        the safeguards used by writing to
+        <a href="mailto:sparrow-codes@protonmail.com">sparrow-codes@protonmail.com</a>.
     </p>
 
     <h2>7. Data Retention</h2>
